@@ -59,7 +59,7 @@ export default function Header() {
                         </small>
                     </span>
 
-                    <span className="hidden whitespace-nowrap font-serif text-[22px] italic text-blue-800 lg:block">
+                    <span className=" whitespace-nowrap font-serif text-[16px] md:text-[24px]  italic text-white lg:text-blue-800">
                         JohnHancock
                     </span>
                 </Link>
