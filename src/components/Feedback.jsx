@@ -1,0 +1,1 @@
+export default function Feedback(){return <a href="mailto:feedback@example.com?subject=Website%20feedback" className="feedback-tab fixed right-0 top-[39%] z-40 hidden bg-[#0800c9] px-3 py-7 text-sm font-semibold text-white [writing-mode:vertical-rl] md:block">Feedback</a>}
